@@ -1,0 +1,7 @@
+code/Backend/distilgpt2_bilstm_model/
+code/Frontend/dataset.csv
+*.csv
+*.ipynb
+*.pt
+*.bin
+*.zip

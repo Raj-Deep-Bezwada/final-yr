@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+     <meta charset="UTF-8">
+     <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+     <meta name="description" content="Mental Health Safety and Depression Detection in Social Media Text Data">
+     <meta name="keywords" content="Mental Health, Depression Detection, Deep Learning, BERT, Flask">
+     <meta name="author" content="Your Team Name">
+     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+
+     <title>Think Safe | Mental Health Detection</title>
+     <!--
+App Starter Template (modified)
+http://www.templatemo.com/tm-492-app-starter
+-->
+     <link rel="stylesheet" href="static/css/bootstrap.min.css">
+     <link rel="stylesheet" href="static/css/animate.css">
+     <link rel="stylesheet" href="static/css/font-awesome.min.css">
+     <link rel="stylesheet" href="static/css/magnific-popup.css">
+     <link rel="stylesheet" href="static/css/owl.theme.css">
+     <link rel="stylesheet" href="static/css/owl.carousel.css">
+     <link href='https://fonts.googleapis.com/css?family=Unica+One' rel='stylesheet' type='text/css'>
+     <link href='https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,300,700' rel='stylesheet' type='text/css'>
+     <link rel="stylesheet" href="static/css/style.css">
+</head>
+
+<body data-spy="scroll" data-target=".navbar-collapse" data-offset="50">
+
+     <!-- PRE LOADER -->
+     <div class="preloader">
+          <div class="sk-spinner sk-spinner-pulse"></div>
+     </div>
+
+     <!-- Navigation Section -->
+     <div class="navbar navbar-default navbar-fixed-top">
+          <div class="container">
+               <div class="navbar-header">
+                    <button class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+                         <span class="icon icon-bar"></span>
+                         <span class="icon icon-bar"></span>
+                         <span class="icon icon-bar"></span>
+                    </button>
+                    <a href="index.html" class="navbar-brand"><span>Think</span> Safe</a>
+               </div>
+               <div class="collapse navbar-collapse">
+                    <ul class="nav navbar-nav navbar-right">
+                         <li><a href="#home" class="smoothScroll">Home</a></li>
+                         <li><a href="#about" class="smoothScroll">About</a></li>
+                         <li><a href="#features" class="smoothScroll">Features</a></li>
+                         <li><a href="#" data-toggle="modal" data-target="#registerModal">Register</a></li>
+                         <li><a href="#" data-toggle="modal" data-target="#loginModal">Login</a></li>
+                    </ul>
+               </div>
+          </div>
+     </div>
+
+     <!-- Home Section -->
+     <section id="home" class="main">
+          <div class="overlay"></div>
+          <div class="container">
+               <div class="row">
+                    <div class="wow fadeInUp col-md-6 col-sm-5 col-xs-10 col-xs-offset-1 col-sm-offset-0"
+                         data-wow-delay="0.2s">
+                         <img src="static/images/dole777-EQSPI11rf68-unsplash.jpg" class="img-responsive" alt="Home"
+                              style="width: 600px; height: 380px; border-radius: 29px;">
+                    </div>
+                    <div class="col-md-6 col-sm-7 col-xs-12">
+                         <div class="home-thumb">
+                              <h1 class="wow fadeInUp" data-wow-delay="0.6s">Mental Health Safety and Depression
+                                   Detection in Social Media Text Data</h1>
+                              <p class="wow fadeInUp" data-wow-delay="0.8s">Transforming social data into mental health
+                                   insights!</p>
+                              <p class="wow fadeInUp" data-wow-delay="0.8s">A Classification Approach Based on a Deep
+                                   Learning Model</p>
+                         </div>
+                    </div>
+               </div>
+          </div>
+     </section>
+
+     <!-- About Section (formerly newsletter) -->
+     <section id="about" class="about-section">
+          <div class="overlay"></div>
+          <div class="container">
+               <div class="row">
+                    <div class="col-md-offset-1 col-md-10 col-sm-12">
+                         <div class="wow bounceIn section-title">
+                              <h2>About The Project</h2>
+                              <p class="wow fadeInUp" data-wow-delay="0.3s">
+                                   This project focuses on identifying mental health status, specifically detecting 
+                                   depression, through analyzing social media text data using state‑of‑the‑art deep 
+                                   learning models. The system is designed to help monitor mental well‑being by 
+                                   automatically classifying user‑generated content as indicative of depression or 
+                                   healthy mental state.
+                              </p>
+                         </div>
+                         <div class="row wow fadeInUp" data-wow-delay="0.5s">
+                              <div class="col-md-6">
+                                   <h4>🧠 Deep Learning Models Used</h4>
+                                   <ul>
+                                        <li>BERT + CNN</li>
+                                        <li>DistilBERT + BiLSTM</li>
+                                        <li>DeBERTa + BiLSTM</li>
+                                        <li>DistilGPT2 + BiLSTM</li>
+                                   </ul>
+                              </div>
+                              <div class="col-md-6">
+                                   <h4>📊 Dataset & Classification</h4>
+                                   <ul>
+                                        <li>Social media posts related to mental health</li>
+                                        <li>Binary classification: Healthy / Depressed</li>
+                                        <li>7-class fine‑grained labels (Anxiety, Bipolar, Depression, Normal, Personality disorder, Stress, Suicidal)</li>
+                                   </ul>
+                              </div>
+                         </div>
+                         <div class="wow fadeInUp" data-wow-delay="0.7s">
+                              <h4>⚙️ System Architecture</h4>
+                              <p>
+                                   The web application is built with <strong>Flask</strong> (backend) and 
+                                   <strong>HTML, CSS, JavaScript</strong> (frontend). Users can register, log in, 
+                                   input text, and receive instant mental health predictions. The best‑performing 
+                                   model (DistilBERT+BiLSTM) is deployed for real‑time inference.
+                              </p>
+                              <p>
+                                   This study highlights the potential of deep learning techniques in understanding 
+                                   mental health signals from text inputs, contributing to accessible mental health 
+                                   monitoring tools.
+                              </p>
+                         </div>
+                    </div>
+               </div>
+          </div>
+     </section>
+
+     <!-- Features Section (new) -->
+     <section id="features" class="features-section">
+          <div class="container">
+               <div class="row">
+                    <div class="col-md-12">
+                         <div class="wow bounceIn section-title">
+                              <h2>Key Features</h2>
+                         </div>
+                    </div>
+                    <div class="wow fadeInUp col-md-4 col-sm-6" data-wow-delay="0.3s">
+                         <div class="feature-thumb">
+                              <i class="fa fa-lock"></i>
+                              <h4>Secure User Authentication</h4>
+                              <p>Register and login with encrypted credentials. Your data is private.</p>
+                         </div>
+                    </div>
+                    <div class="wow fadeInUp col-md-4 col-sm-6" data-wow-delay="0.5s">
+                         <div class="feature-thumb">
+                              <i class="fa fa-comment"></i>
+                              <h4>Real‑Time Text Analysis</h4>
+                              <p>Enter any social media text or personal note and get instant mental health prediction.</p>
+                         </div>
+                    </div>
+                    <div class="wow fadeInUp col-md-4 col-sm-6" data-wow-delay="0.7s">
+                         <div class="feature-thumb">
+                              <i class="fa fa-bar-chart"></i>
+                              <h4>Multi‑Class Classification</h4>
+                              <p>Detects 7 different mental health conditions with high accuracy.</p>
+                         </div>
+                    </div>
+               </div>
+          </div>
+     </section>
+
+     <!-- Enhanced Footer Section -->
+     <footer>
+          <div class="container">
+               <div class="row">
+                    <div class="col-md-4 col-sm-6">
+                         <div class="wow fadeInUp footer-info" data-wow-delay="0.2s">
+                              <h4>About Think Safe</h4>
+                              <p>
+                                   Think Safe is an academic research project aimed at leveraging AI for early 
+                                   mental health issue detection from social media text. We strive to make mental 
+                                   wellness support accessible through technology.
+                              </p>
+                         </div>
+                    </div>
+                    <div class="col-md-4 col-sm-6">
+                         <div class="wow fadeInUp footer-links" data-wow-delay="0.4s">
+                              <h4>Quick Links</h4>
+                              <ul>
+                                   <li><a href="#home" class="smoothScroll">Home</a></li>
+                                   <li><a href="#about" class="smoothScroll">About</a></li>
+                                   <li><a href="#features" class="smoothScroll">Features</a></li>
+                                   <li><a href="#" data-toggle="modal" data-target="#registerModal">Register</a></li>
+                                   <li><a href="#" data-toggle="modal" data-target="#loginModal">Login</a></li>
+                              </ul>
+                         </div>
+                    </div>
+                    <div class="col-md-4 col-sm-12">
+                         <div class="wow fadeInUp footer-contact" data-wow-delay="0.6s">
+                              <h4>Contact Us</h4>
+                              <p><i class="fa fa-envelope"></i> support@thinksafe.org</p>
+                              <p><i class="fa fa-phone"></i> +1 (123) 456-7890</p>
+                         </div>
+                    </div>
+               </div>
+               <div class="row">
+                    <div class="col-md-12">
+                         <div class="wow fadeInUp footer-copyright" data-wow-delay="0.8s">
+                              <p>Copyright &copy; 2026 Think Safe | Mental Health Detection Project. All rights reserved.</p>
+                         </div>
+                    </div>
+               </div>
+          </div>
+     </footer>
+
+     <!-- Register Modal -->
+     <div class="modal fade" id="registerModal" tabindex="-1" role="dialog" aria-labelledby="myModalLabel"
+          aria-hidden="true">
+          <div class="modal-dialog">
+               <div class="modal-content modal-popup">
+                    <div class="modal-header">
+                         <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span
+                                   aria-hidden="true">&times;</span></button>
+                         <h2 class="modal-title">Enter your Details</h2>
+                    </div>
+                    <form action="/register" method="post">
+                         <input name="name" type="text" class="form-control" id="name" placeholder="Your Name" required>
+                         <input name="email" type="email" class="form-control" id="email" placeholder="Email Address"
+                              required>
+                         <input name="password" type="password" class="form-control" id="password"
+                              placeholder="Enter Password" required>
+                         <input name="confirmpassword" type="password" class="form-control" id="confirmpassword"
+                              placeholder="Confirm password" required>
+                         <input name="submit" type="submit" class="form-control" id="submit" value="Register">
+                    </form>
+               </div>
+          </div>
+     </div>
+
+     <!-- Login Modal -->
+     <div class="modal fade" id="loginModal" tabindex="-1" role="dialog" aria-labelledby="myModalLabel"
+          aria-hidden="true">
+          <div class="modal-dialog">
+               <div class="modal-content modal-popup">
+                    <div class="modal-header">
+                         <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span
+                                   aria-hidden="true">&times;</span></button>
+                         <h2 class="modal-title">Login Here!</h2>
+                    </div>
+                    <form action="/login" method="post">
+                         <input name="email" type="email" class="form-control" id="login-email" placeholder="Email Address"
+                              required>
+                         <input name="password" type="password" class="form-control" id="login-password"
+                              placeholder="Enter Password" required>
+                         <input name="submit" type="submit" class="form-control" id="login-submit" value="Login">
+                    </form>
+               </div>
+          </div>
+     </div>
+
+     {% if message %}
+     <script>
+          alert("{{message}}");
+     </script>
+     {% endif %}
+
+     <!-- Back to top -->
+     <a href="#" class="go-top"><i class="fa fa-angle-up"></i></a>
+
+     <!-- SCRIPTS -->
+     <script src="static/js/jquery.js"></script>
+     <script src="static/js/bootstrap.min.js"></script>
+     <script src="static/js/jquery.magnific-popup.min.js"></script>
+     <script src="static/js/magnific-popup-options.js"></script>
+     <script src="static/js/owl.carousel.min.js"></script>
+     <script src="static/js/smoothscroll.js"></script>
+     <script src="static/js/wow.min.js"></script>
+     <script src="static/js/custom.js"></script>
+</body>
+
+</html>
